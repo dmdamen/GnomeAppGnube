@@ -18,11 +18,11 @@
       <li>Follow channels without a Google account</li>
     </ul>
   </description>
-  <url type="homepage">https://github.com/dmdamen/Gnube</url>
+  <url type="homepage">https://github.com/dmdamen/GnomeAppGnube</url>
   <launchable type="desktop-id">io.github.dmdamen.Gnube.desktop</launchable>
   <screenshots>
     <screenshot type="default">
-      <image>https://raw.githubusercontent.com/dmdamen/Gnube/main/docs/screenshots/search.png</image>
+      <image>https://raw.githubusercontent.com/dmdamen/GnomeAppGnube/main/docs/screenshots/search.png</image>
     </screenshot>
   </screenshots>
   <content_rating type="oars-1.1"/>
